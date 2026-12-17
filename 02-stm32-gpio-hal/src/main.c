@@ -1,7 +1,7 @@
 /*
  * 날짜: 2026-11-16
- * 목적: NUCLEO-F446RE 사용자 LED(LD2, PA5)를 0.5초 간격으로 깜빡이기 (HAL 버전)
- * 실험 결과: (보드가 도착하면 직접 실행해 보고 작성)
+ * 목적: NUCLEO-F446RE 사용자 LED(LD2, PA5)를 1초 간격으로 깜빡이기 (HAL 버전)
+ * 실험 결과: 업로드 후 LD2가 깜빡이는 것을 확인함
  */
 
 #include "stm32f4xx_hal.h"                // HAL 라이브러리 헤더 포함
@@ -27,6 +27,6 @@ int main(void)
     while (1)                             // 무한 반복
     {
         HAL_GPIO_TogglePin(GPIOA, GPIO_PIN_5);  // PA5 출력을 반전 (켜짐 ↔ 꺼짐)
-        HAL_Delay(500);                   // 500ms 대기
+        HAL_Delay(1000);                   // 1000ms 대기
     }
 }
