@@ -1,4 +1,4 @@
-# STM32 ADC 및 ADC + PWM + UART 통합 실습
+# STM32 ADC 및 ADC + PWM + UART 통합 실습 (8주차)
 
 날짜: 2026-12-30
 보드: NUCLEO-F446RE / 환경: VS Code + PlatformIO (framework=stm32cube)
