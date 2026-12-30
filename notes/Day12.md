@@ -1,5 +1,4 @@
-# STM32 Timer 및 PWM (7주차)
-
+# STM32 Timer 및 PWM
 날짜: 2026-12-24
 보드: NUCLEO-F446RE / 환경: VS Code + PlatformIO (framework=stm32cube)
 
