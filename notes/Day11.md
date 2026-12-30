@@ -1,4 +1,4 @@
-# STM32 UART 통신
+# STM32 UART 통신 (7주차)
 
 날짜: 2026-12-21, 2026-12-23
 보드: NUCLEO-F446RE / 환경: VS Code + PlatformIO (framework=stm32cube)
